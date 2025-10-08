@@ -1,0 +1,1 @@
+To perform a CFD (Computational Fluid Dynamics) analysis of turbulent airflow over a car using ANSYS Fluent, enabling beginners to understand external aerodynamics and airflow visualization around vehicles.
